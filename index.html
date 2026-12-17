@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diciembre con sabor a buñuelo: los datos de Rappi</title>
+<style>
+:root{--bg:#fff;--ink:#111;--muted:#6b6b6b;--line:#ececec;--red:#d0021b;color-scheme:light;box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding:34px 22px 48px}
+button{font:inherit;color:inherit;cursor:pointer}
+h1{border-top:4px solid var(--red);padding-top:22px;font:700 30px/1.15 Georgia,"Times New Roman",serif;margin:0 0 8px}
+h2{font:400 21px/1.2 Georgia,serif;margin:28px 0 10px}
+.sub{color:var(--muted);margin:0 0 14px;font-size:15px;max-width:60ch}
+svg{display:block;width:100%;height:auto}
+.belt{margin:0 0 4px}.belt svg{border-radius:6px}
+.bc{font-size:13px;color:var(--muted);margin:6px 0 10px}.bc b{color:var(--ink)}
+.bx{animation:slide 18s linear infinite}
+@keyframes slide{from{transform:translateX(-50px)}to{transform:translateX(690px)}}
+.bt{stroke-dasharray:10 8;animation:bt 1s linear infinite}
+@keyframes bt{to{stroke-dashoffset:-18}}
+.pn{animation:fly 26s linear infinite}
+@keyframes fly{from{transform:translateX(-140px)}to{transform:translateX(690px)}}
+#ov{transition:opacity .6s}
+.tabs{display:flex;border-bottom:1px solid #ccc;margin:14px 0 18px;overflow-x:auto}
+.tab{background:none;border:0;border-bottom:4px solid transparent;padding:10px 14px;font-weight:700;font-size:15px;margin-bottom:-1px;white-space:nowrap}
+.tab[aria-pressed=true]{border-bottom-color:var(--red)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:12px;align-items:center}
+.grp{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.pill{background:#fff;border:1px solid var(--ink);border-radius:999px;padding:4px 13px;font-size:13px}
+.pill[aria-pressed=true]{background:var(--ink);color:#fff}
+.note{font-size:13px;color:var(--muted);margin:10px 0 0;max-width:62ch}.note b{color:var(--ink)}
+.tg{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--red);border:1px solid var(--red);padding:0 6px;margin-right:6px;vertical-align:1px}
+.big{font:400 46px/1 Georgia,serif;margin:4px 0}.big small{font-size:18px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+.rings{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center}
+.rings svg{max-width:96px;margin:0 auto}.rings b{display:block;font-size:13px}.rings span{font-size:11px;color:var(--muted);line-height:1.3;display:block}
+.rw{display:grid;grid-template-columns:minmax(130px,36%) 1fr;gap:12px;align-items:center;padding:6px 4px}
+.rw .lb{font-size:13px;line-height:1.25}
+.tr{position:relative;display:block;height:16px;background:#f4f4f4;border-radius:3px}
+.fill{position:absolute;left:0;top:0;height:100%;width:0;border-radius:3px;transition:width .9s cubic-bezier(.2,.7,.2,1)}
+.v{position:absolute;top:0;font-size:12px;font-weight:700;line-height:16px;white-space:nowrap;transition:left .9s cubic-bezier(.2,.7,.2,1)}
+.tags{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding-top:16px}
+.pt{border:1px solid #ddd;border-radius:6px;padding:14px 8px 10px;text-align:center;position:relative;transform-origin:50% -16px;animation:swg 3.4s ease-in-out infinite}
+.pt:nth-child(2){animation-delay:-1.1s}.pt:nth-child(3){animation-delay:-2.2s}
+.pt:before{content:"";position:absolute;left:50%;top:-16px;height:16px;width:1px;background:#999}
+.pt:after{content:"";position:absolute;left:50%;top:5px;width:7px;height:7px;margin-left:-3.5px;border:1px solid #bbb;border-radius:50%}
+.pt span{font-size:12px;color:var(--muted);display:block;line-height:1.3;margin-top:6px}.pt b{font:400 24px Georgia,serif;color:var(--red)}
+@keyframes swg{50%{transform:rotate(3deg)}25%,75%{transform:rotate(-3deg)}}
+.cs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cs div{border-top:3px solid var(--ink);padding-top:8px;animation:rise .5s both}
+.cs i{display:inline-flex;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;font:700 10px/1 Arial,sans-serif;align-items:center;justify-content:center;font-style:normal}
+.cs span{display:block;font-size:13px;color:#333;margin-top:6px;line-height:1.4}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+.toy{background:#f8f8f8;border-radius:4px;padding:14px 16px}
+.toy input{width:100%;accent-color:var(--red);margin:6px 0}
+.vc{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vo{border:1px solid var(--line);border-radius:8px;padding:12px;transition:opacity .3s,transform .3s,border-color .3s;animation:rise .5s both}
+.vo.d{opacity:.25;transform:scale(.98)}.vo:not(.d){border-color:var(--ink)}
+.vo svg{width:46px;animation:bob 3.2s ease-in-out infinite}.vo h3{font:400 16px Georgia,serif;margin:6px 0 0}.vo small{display:block;font-size:11px;color:var(--muted);margin-bottom:6px}.vo p{font-size:13px;margin:0;color:#333;line-height:1.45}
+@keyframes bob{50%{transform:translateY(-3px)}}
+.dk{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.dc{background:none;border:1px solid var(--line);border-radius:8px;padding:10px 4px;text-align:center;font-size:12px;font-weight:700}
+.dc[aria-pressed=true]{border-color:var(--red)}
+.dc svg{width:44px;margin:0 auto 4px}
+.dd{border-left:4px solid var(--red);background:#f8f8f8;padding:12px 16px;margin-top:12px;font-size:14px;min-height:72px}.dd b{display:block;font:400 19px Georgia,serif;margin-bottom:2px}
+.quote{border-left:4px solid var(--ink);padding:10px 16px;margin:18px 0 0;background:#fafafa;font:italic 14px/1.5 Georgia,serif;color:#222}
+.quote cite{display:block;margin-top:6px;font:700 12px/1 "Helvetica Neue",Arial,sans-serif;font-style:normal;color:var(--muted)}
+.src{margin-top:30px;padding-top:12px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+@media (max-width:560px){.two,.vc{grid-template-columns:1fr}.dk{grid-template-columns:repeat(5,1fr);gap:4px}.dc{font-size:10px}.tags,.cs{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.bx,.bt,.pn,.pt,.vo svg,.cs div,.vo{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Buñuelos en diciembre: así se vive la tradición</h1>
+  <p class="sub">Más de 120.000 pedidos de buñuelos a restaurantes y cerca de 2.500 órdenes de mezcla por Turbo (Rappi) muestran cómo una costumbre navideña se adapta al comercio digital en Colombia.</p>
+  <div class="belt">
+    <svg viewBox="0 0 640 128" role="img" aria-label="Banda animada de pedidos navideños: buñuelos recién hechos para el desayuno o cajas de mezcla por Turbo para las novenas">
+      <defs><clipPath id="cp"><rect x="346" y="0" width="300" height="128"/></clipPath></defs>
+      <rect width="640" height="128" fill="#fff"/>
+      <!-- Nube/estrella navideña sutil en movimiento -->
+      <g class="pn">
+        <g transform="translate(0 10) scale(.85)">
+          <path d="M-90 14H-10" stroke="#ccc" stroke-width="2" stroke-dasharray="5 5"/>
+          <circle cx="16" cy="14" r="10" fill="#d0021b"/>
+          <path d="M16 7l1.8 4.2 4.6.4-3.5 3 1.1 4.5-4-2.4-4 2.4 1.1-4.5-3.5-3 4.6-.4z" fill="#fff"/>
+          <text x="34" y="18" font-size="11" font-weight="700" fill="#111" font-family="Georgia,serif">Diciembre en Rappi</text>
+        </g>
+      </g>
+      <g transform="translate(0 16)">
+        <text id="gl" x="320" y="29" text-anchor="middle" font-size="11" font-weight="700" fill="#111"></text>
+        <rect y="84" width="640" height="18" fill="#1f1f1f"/>
+        <line class="bt" x1="0" x2="640" y1="88" y2="88" stroke="#555" stroke-width="2"/>
+        <rect y="102" width="640" height="4" fill="#ddd"/>
+        <g id="px"></g>
+        <g clip-path="url(#cp)"><g id="ov" style="opacity:0"></g></g>
+        <rect x="292" y="36" width="6" height="48" fill="#111"/>
+        <rect x="342" y="36" width="6" height="48" fill="#111"/>
+        <rect x="288" y="32" width="64" height="9" fill="#111"/>
+        <text x="320" y="39" text-anchor="middle" font-size="6.5" font-weight="700" fill="#fff">NAVIDAD</text>
+        <text x="8" y="76" font-size="10" fill="#6b6b6b">Panaderías y Turbo</text>
+        <text x="632" y="76" text-anchor="end" font-size="10" fill="#6b6b6b">La mesa colombiana</text>
+      </g>
+    </svg>
+    <p class="bc" id="bl"></p>
+    <div class="grp">
+      <button class="pill" data-modo="0" aria-pressed="true">Desayuno: recién hechos (9–10 a. m.)</button>
+      <button class="pill" data-modo="1" aria-pressed="false">Novena: mezcla en casa por Turbo (4–8 p. m.)</button>
+    </div>
+  </div>
+  <div id="app"></div>
+  <div class="src">Fuente: Comunicado de prensa de Rappi Colombia (diciembre de 2026), con datos del año anterior y registros destacados de diciembre de 2025.</div>
+</div>
+<script>
+(function(){
+var $=id=>document.getElementById(id),app=$("app"),fm=n=>Math.round(n).toLocaleString("es-CO");
+var S={tab:"c",modo:0,dk:0,th:"all",mixQty:1};
+
+var V=[
+ ["Sr. Buñuelo","Restaurantes líderes","Uno de los tres comercios que encabezan el ranking de pedidos de buñuelos a través de la superapp en Colombia.",["rest"],"#d0021b"],
+ ["Pan Pa’ Ya!","Restaurantes líderes","Referente de panadería colombiana que se posiciona entre los favoritos para pedir buñuelos recién hechos en diciembre.",["rest"],"#111111"],
+ ["El Kiosco","Restaurantes líderes","Completa el podio de los comercios con mayor volumen de pedidos de buñuelos mediante Rappi.",["rest"],"#9a9a9a"],
+ ["Maizena y La Abuela","Marcas de mezcla en Turbo","Lideran las preferencias de quienes preparan buñuelos en casa; su demanda se dispara un 140 % en diciembre.",["casa"],"#e58a93"]
+];
+var TH=[["all","Todos"],["rest","Comercios líderes"],["casa","En casa (Turbo)"]];
+
+var DK=[
+ ["Pandebono","Pandebono","Uno de los acompañamientos más habituales en los pedidos de buñuelos a restaurantes y panaderías.",'<svg viewBox="0 0 48 48"><circle cx="24" cy="26" r="14" fill="#fff" stroke="#111" stroke-width="2.5"/><circle cx="24" cy="26" r="5" fill="#d0021b"/></svg>'],
+ ["Empanadas","Empanadas","Clásico de la mañana y las reuniones que suele sumarse a la misma orden de buñuelos.",'<svg viewBox="0 0 48 48"><path d="M8 32a16 16 0 0 1 32 0Z" fill="#fff" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/><path d="M12 32h24" stroke="#d0021b" stroke-width="3"/></svg>'],
+ ["Bebidas","Avena, café y chocolate caliente","Las bebidas tradicionales que completan el desayuno navideño entre las 9:00 y las 10:00 a. m.",'<svg viewBox="0 0 48 48"><rect x="12" y="18" width="20" height="20" rx="3" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M32 22h4a4 4 0 0 1 0 8h-4" fill="none" stroke="#111" stroke-width="2.2"/><path d="M18 12c0-3 2-3 2-6M25 12c0-3 2-3 2-6" fill="none" stroke="#d0021b" stroke-width="2" stroke-linecap="round"/></svg>'],
+ ["Natilla","Mezcla para natilla","En las compras por Turbo para preparar en casa, es la compañera inseparable de la mezcla para buñuelos.",'<svg viewBox="0 0 48 48"><rect x="10" y="16" width="28" height="22" rx="4" fill="#fff" stroke="#111" stroke-width="2.2"/><rect x="10" y="16" width="28" height="7" rx="2" fill="#d0021b"/><text x="24" y="33" text-anchor="middle" font-size="8" font-weight="700" fill="#111">NOVENA</text></svg>'],
+ ["Ingredientes","Quesos, leche y huevos","Los frescos básicos que completan la canasta de quienes arman la receta familiar en minutos.",'<svg viewBox="0 0 48 48"><path d="M10 34l14-18 14 18Z" fill="#fff" stroke="#111" stroke-width="2.2" stroke-linejoin="round"/><circle cx="22" cy="28" r="2.5" fill="#d0021b"/><circle cx="28" cy="30" r="2" fill="#111"/></svg>']
+];
+
+var pill=(a,v,l,on)=>'<button class="pill" data-a="'+a+'" data-v="'+v+'" aria-pressed="'+on+'">'+l+"</button>";
+var tab=(v,l)=>'<button class="tab" data-a="tab" data-v="'+v+'" aria-pressed="'+(S.tab===v)+'">'+l+"</button>";
+var bar=(lb,w,c,t)=>'<div class="rw"><span class="lb">'+lb+'</span><span class="tr"><span class="fill" data-w="'+w+'" style="background:'+c+'"></span><span class="v" data-l="'+(w+1)+'" style="left:0">'+t+"</span></span></div>";
+
+function belt(){
+  var h="",o="";
+  for(var k=0;k<8;k++){
+    var t=k/8,st='style="animation-delay:-'+(t*18).toFixed(2)+"s;transform:translateX("+(-50+t*740).toFixed(0)+'px)"';
+    h+='<g class="bx" '+st+'><circle cx="17" cy="70" r="13" fill="#d4d4d4" stroke="#111" stroke-width="1.2"/><circle cx="13" cy="66" r="2" fill="#fff" opacity=".6"/></g>';
+    o+='<g class="bx" '+st+'><rect x="2" y="56" width="30" height="28" rx="3" fill="#d0021b"/><text x="17" y="73" text-anchor="middle" font-size="6.5" font-weight="700" fill="#fff">TURBO</text></g>';
+  }
+  $("px").innerHTML=h;$("ov").innerHTML=o;setModo();
+}
+
+function setModo(){
+  $("ov").style.opacity=S.modo?1:0;
+  var g=$("gl");
+  g.textContent=S.modo?"43 % de las compras de mezcla: 4:00 a 8:00 p. m.":"Hora pico de buñuelos listos: 9:00 a 10:00 a. m.";
+  g.setAttribute("fill",S.modo?"#d0021b":"#111");
+  $("bl").innerHTML=S.modo
+    ?"<b>En casa (Turbo):</b> cerca de 2.500 pedidos de mezcla en diciembre, un 140 % más que el promedio mensual del resto del año."
+    :"<b>En restaurantes:</b> más de 120.000 pedidos de buñuelos en diciembre en más de 950 restaurantes aliados en Colombia.";
+  document.querySelectorAll("[data-modo]").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.modo===S.modo));
+}
+
+function cu(){
+  document.querySelectorAll(".cu").forEach(el=>{
+    var n=+el.dataset.n,t0=null;
+    if(matchMedia("(prefers-reduced-motion:reduce)").matches){el.textContent=fm(n);return}
+    (function s(t){if(t0===null)t0=t;var k=Math.min(1,(t-t0)/1300);el.textContent=fm(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(s)})(performance.now());
+  });
+}
+
+function ring(p,t,d){
+  return '<div><svg viewBox="0 0 90 90" role="img" aria-label="'+p+' % '+t+'"><circle cx="45" cy="45" r="36" fill="none" stroke="#eee" stroke-width="10"/><circle class="rg" data-d="'+p+'" cx="45" cy="45" r="36" fill="none" stroke="#d0021b" stroke-width="10" pathLength="100" transform="rotate(-90 45 45)" style="stroke-dasharray:0 100;transition:stroke-dasharray 1.2s cubic-bezier(.2,.7,.2,1)"/><text x="45" y="52" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#111">'+p+' %</text></svg><b>'+t+"</b><span>"+d+"</span></div>";
+}
+
+function consumo(){
+  var h='<div class="two"><div><div class="note" style="margin:0">Pedidos de buñuelos a restaurantes</div><div class="big">+<span class="cu" data-n="120000">0</span></div><p class="note" style="margin-top:0">En diciembre, en más de 950 restaurantes que ofrecen este producto a través de Rappi en Colombia.</p></div><div class="rings">'+ring(40,"panaderías","4 de cada 10 pedidos incluyen buñuelos")+ring(43,"en la tarde","compras de mezcla entre 4 y 8 p. m.")+"</div></div>";
+  h+='<h2>Las fechas clave del calendario</h2>'+bar("7 de dic. (Velitas)",86,"#d0021b","+11.000 pedidos")+bar("24 de dic. (Navidad)",47,"#111","≈ 6.000 pedidos")+'<p class="note">El <b>Día de las Velitas</b> también lideró en restaurantes con un estimado de <b>270.000 buñuelos vendidos</b> y en Turbo con <b>más de 570 pedidos de mezcla</b>.</p>';
+  h+='<h2>No se piden de a uno</h2><div class="tags"><div class="pt"><b>30 u.</b><span>presentación de alta demanda</span></div><div class="pt"><b>80 u.</b><span>caja favorita para compartir</span></div><div class="pt"><b>400</b><span>mini buñuelos (pedido récord 2025)</span></div></div><p class="note">Las presentaciones grandes dominan los pedidos navideños en la plataforma.</p>';
+  return h;
+}
+
+function momentos(){
+  var h='<div class="toy"><b>El ejemplo de Turbo en Medellín (16 de dic. de 2025, 1:23 p. m.)</b><br><label for="ms" style="font-size:13px">Cajas de mezcla Maizena (referencia: 10 cajas = $ 119.000): <b id="mn"></b></label><input type="range" id="ms" min="1" max="10" step="1" value="'+S.mixQty+'"><div id="mb"></div></div>';
+  h+='<h2>Dos formas de vivir la misma tradición</h2><div class="cs">'+[["9–10 a.m.","<b>El desayuno:</b> pico de demanda de buñuelos recién preparados en panaderías y restaurantes."],["4–8 p.m.","<b>Preparar la novena:</b> el 43 % de las compras de mezcla en Turbo se concentra en esta franja."],["+140 %","<b>Salto navideño:</b> la demanda de mezcla para buñuelos en Turbo frente al promedio mensual del año."]].map((c,i)=>'<div style="animation-delay:'+i*.1+'s"><i>'+c[0]+"</i><span>"+c[1]+"</span></div>").join("")+"</div>";
+  h+='<blockquote class="quote">“La Navidad colombiana no está cambiando sus tradiciones, está cambiando la forma de resolverlas. Desde una panadería de barrio que encuentra nuevos clientes hasta una familia que necesita los ingredientes para la novena en minutos, la tecnología está abriendo nuevas oportunidades de consumo y de negocio.”<cite>Matías Laks, country manager de Rappi Colombia</cite></blockquote>';
+  return h;
+}
+
+function mixBars(){
+  var q=S.mixQty,total=q*11900;
+  $("mn").textContent=q+(q===1?" caja":" cajas");
+  $("mb").innerHTML=bar("Tu selección ("+q+" u.)",q/10*86,"#d0021b","$ "+fm(total))+bar("Pedido real (10 u.)",86,"#111","$ 119.000")+'<p class="note" style="margin-top:8px"><span class="tg">Cálculo proporcional</span>Basado en el pedido real registrado en Medellín el 16 de diciembre de 2025 (10 unidades de mezcla Maizena por $ 119.000).</p>';
+  document.querySelectorAll("#mb .fill").forEach(e=>e.style.width=e.dataset.w+"%");
+  document.querySelectorAll("#mb .v").forEach(e=>e.style.left=e.dataset.l+"%");
+}
+
+function avatar(c,i){
+  return '<svg viewBox="0 0 48 52" aria-hidden="true" style="animation-delay:-'+i*.7+'s"><circle cx="24" cy="24" r="23" fill="#f5f5f5"/><circle cx="24" cy="26" r="12" fill="'+c+'"/><circle cx="20" cy="22" r="2.2" fill="#fff" opacity=".55"/></svg>';
+}
+
+function protagonistas(){
+  var h='<div class="ctl"><div class="grp">'+TH.map(t=>pill("th",t[0],t[1],S.th===t[0])).join("")+'</div></div><div class="vc">';
+  V.forEach((v,i)=>{var ok=S.th==="all"||v[3].indexOf(S.th)>-1;h+='<div class="vo'+(ok?"":" d")+'" style="animation-delay:'+i*.08+'s">'+avatar(v[4],i)+'<h3>'+v[0]+"</h3><small>"+v[1]+"</small><p>"+v[2]+"</p></div>"});
+  return h+'</div><p class="note">Rappi opera en más de 60 ciudades y 72 municipios de Colombia, con más de 30.000 aliados comerciales y más de 60.000 repartidores independientes registrados.</p>';
+}
+
+function mesa(){
+  var d=DK[S.dk];
+  return '<p class="note" style="margin:0 0 10px">La tradición rara vez llega sola. Explora los acompañamientos favoritos en restaurantes y la canasta más pedida en Turbo para preparar en casa:</p><div class="dk">'+DK.map((x,i)=>'<button class="dc" data-a="dk" data-v="'+i+'" aria-pressed="'+(S.dk===i)+'">'+x[3]+x[0]+"</button>").join("")+'</div><div class="dd"><b>'+d[1]+"</b>"+d[2]+'</div><p class="note">Tanto en el desayuno como en la novena, el buñuelo articula una canasta compartida entre panadería tradicional e ingredientes frescos.</p>';
+}
+
+function render(){
+  app.innerHTML='<div class="tabs">'+tab("c","El consumo")+tab("m","Dos momentos")+tab("p","Líderes")+tab("a","La mesa")+"</div>"+({c:consumo,m:momentos,p:protagonistas,a:mesa})[S.tab]();
+  if(S.tab==="c")cu();
+  if(S.tab==="m"){mixBars();$("ms").oninput=function(){S.mixQty=+this.value;mixBars()}}
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    app.querySelectorAll(".fill[data-w]").forEach(e=>e.style.width=e.dataset.w+"%");
+    app.querySelectorAll(".v[data-l]").forEach(e=>e.style.left=e.dataset.l+"%");
+    app.querySelectorAll(".rg").forEach(e=>e.style.strokeDasharray=e.dataset.d+" 100");
+  }));
+}
+
+document.addEventListener("click",e=>{
+  var m=e.target.closest("[data-modo]");if(m){S.modo=+m.dataset.modo;setModo();return}
+  var b=e.target.closest("[data-a]");if(!b)return;
+  var a=b.dataset.a,v=b.dataset.v;
+  if(a==="dk")S.dk=+v;else S[a==="tab"?"tab":a]=v;
+  render();
+});
+
+belt();render();
+})();
+</script>
+</body>
+</html>
